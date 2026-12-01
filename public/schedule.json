@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T17:58:50.560Z",
+  "updatedAt": "2026-12-01T17:59:06.768Z",
   "business": {
     "name": "Allied Remodeling",
     "website": "https://alliedremodeling.com/",
@@ -2218,6 +2218,26 @@
           "label": "Visitors on Sat, Dec 5",
           "days": [
             "saturday"
+          ],
+          "timeCondition": "all",
+          "targetDate": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "week-1796147946767-c736p",
+      "label": "Sun, Dec 6",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "rules": [
+        {
+          "id": "rule-1796147946767-ctn3n",
+          "label": "Visitors on Sun, Dec 6",
+          "days": [
+            "sunday"
           ],
           "timeCondition": "all",
           "targetDate": "2026-12-08"

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:38:21.050Z",
+  "updatedAt": "2026-12-30T20:55:28.726Z",
   "business": {
     "name": "Allied Remodeling",
     "website": "https://alliedremodeling.com/",
@@ -58,8 +58,7 @@
     ],
     "thursday": [
       "14:00",
-      "18:00",
-      "10:00"
+      "18:00"
     ],
     "friday": [
       "18:00",
